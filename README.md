@@ -2,6 +2,8 @@
 
 **Sistema de apoyo a la decisión para la detección de fraude en solicitudes de apertura de cuentas bancarias**
 
+**Documentación:** [Memoria del TFM](docs/Memoria_TFM_Emilio_Navarro.docx) · [Anexos](docs/anexos) · [Dashboards](#dashboards) · [API](#api)
+
 Trabajo Fin de Máster — **Data Science, Big Data & Business Analytics · UCM**  
 **Emilio Andrés Navarro Vergara · 2026**
 
@@ -178,15 +180,24 @@ Después abrir:
 http://127.0.0.1:8000/docs
 ```
 
+### Ejecutar las pruebas
+
+Desde la raíz del repositorio:
+
+```bash
+pip install pytest
+pytest
+```
+
 ---
 
 ## Dashboards
 
-El repositorio contiene dos capas de visualización:
+El repositorio contiene dos capas de visualización, la operativa y la ejecutiva:
 
 - [`TFM_Dashboard_Centinela.ipynb`](TFM_Dashboard_Centinela.ipynb): generación del dashboard y monitorización.
 - [`outputs/dashboard/centinela_ops.html`](outputs/dashboard/centinela_ops.html): dashboard operativo interactivo.
-- [`CENTINELA_Ejecutivo.pbix`](CENTINELA_Ejecutivo.pbix): cuadro de mando ejecutivo en Power BI.
+- [`CENTINELA_Ejecutivo.pbix`](dashboards/CENTINELA_Ejecutivo.pbix): cuadro de mando ejecutivo en Power BI.
 
 ---
 
@@ -194,33 +205,21 @@ El repositorio contiene dos capas de visualización:
 
 ```text
 centinela-fraud-detection/
-│
-├── TFM_Deteccion_Fraude_Emilio_Navarro.ipynb
-├── TFM_Dashboard_Centinela.ipynb
-├── config.ipynb
-├── Memoria_TFM_Emilio_Navarro.docx
-├── CENTINELA_Ejecutivo.pbix
+├── TFM_Deteccion_Fraude_Emilio_Navarro.ipynb   # EDA, modelado y evaluación
+├── TFM_Dashboard_Centinela.ipynb               # panel operativo y monitor de deriva
+├── config.ipynb                                # rutas y constantes compartidas
 ├── requirements.txt
-│
-├── data/
-│   └── referencias al Bank Account Fraud Dataset Suite
-│
+├── dashboards/                                 # cuadro de mando en Power BI
+├── data/                                       # instrucciones para obtener el dataset
+├── docs/                                       # memoria del TFM y anexos en HTML
+├── tests/                                      # pruebas de la API
 └── outputs/
-    ├── Anexos-html/
-    ├── api/
-    │   ├── app.py
-    │   └── ejemplo_solicitud.json
-    ├── dashboard/
-    │   └── centinela_ops.html
+    ├── api/                                    # servicio FastAPI
+    ├── dashboard/                              # panel operativo en HTML
     ├── figuras/
-    ├── modelos/
-    │   └── centinela_v1.joblib
-    ├── powerbi/
-    └── reportes/
-        ├── comparativa_modelos.csv
-        ├── kpis_financieros.json
-        ├── metricas_modelo_final_test.csv
-        └── monitor_psi.csv
+    ├── modelos/                                # modelo empaquetado
+    ├── powerbi/                                # tablas que alimentan Power BI
+    └── reportes/                               # métricas y comparativas
 ```
 
 ---
