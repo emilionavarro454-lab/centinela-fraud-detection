@@ -1,5 +1,7 @@
 # CENTINELA
 
+![CENTINELA — Risk Intelligence](.github/branding/cover.svg)
+
 **Sistema de apoyo a la decisión para la detección de fraude en solicitudes de apertura de cuentas bancarias**
 
 Trabajo Fin de Máster — **Data Science, Big Data & Business Analytics · UCM**  
@@ -7,11 +9,11 @@ Trabajo Fin de Máster — **Data Science, Big Data & Business Analytics · UCM*
 
 > **Proyecto académico de Data Science y Risk Analytics.** Evaluación reproducible sobre datos sintéticos; no corresponde a resultados, datos de clientes ni un sistema desplegado de un banco.
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-4.3-2E8B57)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white)
-![SHAP](https://img.shields.io/badge/Explainability-SHAP-7A5195)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3.12-334155?logo=python&logoColor=white&style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-4.3-334155?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.109-334155?logo=fastapi&logoColor=white&style=flat-square)
+![SHAP](https://img.shields.io/badge/Explainability-SHAP-334155?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-334155?logo=powerbi&logoColor=white&style=flat-square)
 
 ---
 

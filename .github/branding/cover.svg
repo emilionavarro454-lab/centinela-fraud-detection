@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">CENTINELA — Risk Intelligence</title>
+  <desc id="desc">Fraud detection  /  Explainable ML  /  Model governance. Original visual identity for Emilio Navarro's portfolio.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101720"/><stop offset="1" stop-color="#172330"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#D4E0E9" stroke-opacity=".045"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#101720" stop-opacity="0"/><stop offset="1" stop-color="#101720" stop-opacity="0.8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="12" fill="url(#surface)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="11" fill="none" stroke="#8E9BAC" stroke-opacity=".23"/>
+  <path d="M0 11Q0 0 12 0H1200V4H0Z" fill="#D8B674"/>
+  <rect x="776" y="5" width="423" height="294" fill="url(#grid)" opacity=".85"/>
+  <path d="M778 36v228" stroke="#8E9BAC" stroke-opacity=".23"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="51" y="49" fill="#D8B674" font-size="16" letter-spacing="2.5" font-weight="700">DATA SCIENCE &amp; RISK</text>
+    <text x="51" y="139" fill="#F4F1EB" font-size="52" letter-spacing="-1.5" font-weight="700">Risk Intelligence</text>
+    <text x="54" y="183" fill="#ACB9C8" font-size="21">Fraud detection  /  Explainable ML  /  Model governance</text>
+    <path d="M54 222H114" stroke="#D8B674" stroke-width="3" stroke-linecap="round"/>
+    <text x="54" y="254" fill="#D9DFE5" font-size="15" letter-spacing="2.2" font-weight="600">EMILIO NAVARRO</text>
+    <text x="249" y="254" fill="#758596" font-size="15" letter-spacing="1">DATA &amp; TECHNOLOGY</text>
+  </g>
+  <g transform="translate(805 53)" fill="none" stroke-linecap="round" stroke-linejoin="round" color="#D8B674">
+    <path d="M178 13 247 41v62c0 38-27 68-69 86-42-18-69-48-69-86V41z" fill="currentColor" fill-opacity=".075" stroke="currentColor" stroke-width="2.5"/><path d="m178 34 48 20v49c0 27-18 50-48 65-30-15-48-38-48-65V54z" stroke="currentColor" stroke-opacity=".33"/><path d="m153 100 17 17 36-41" stroke="currentColor" stroke-width="5"/><path d="M16 101H92M264 101h74M48 101V57H84M300 101v44h24" stroke="currentColor" stroke-opacity=".55" stroke-dasharray="5 6"/><g fill="currentColor" stroke="none"><circle cx="16" cy="101" r="4"/><circle cx="84" cy="57" r="4"/><circle cx="338" cy="101" r="4"/><circle cx="324" cy="145" r="4"/></g>
+  </g>
+</svg>
