@@ -5,6 +5,8 @@
 Trabajo Fin de Máster — **Data Science, Big Data & Business Analytics · UCM**  
 **Emilio Andrés Navarro Vergara · 2026**
 
+> **Proyecto académico de Data Science y Risk Analytics.** Evaluación reproducible sobre datos sintéticos; no corresponde a resultados, datos de clientes ni un sistema desplegado de un banco.
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-4.3-2E8B57)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white)
@@ -12,6 +14,16 @@ Trabajo Fin de Máster — **Data Science, Big Data & Business Analytics · UCM*
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 
 ---
+
+## En un minuto / Project overview
+
+| Rendimiento en test | Decisión operativa | Impacto económico simulado |
+|---:|---:|---:|
+| **0,8891 ROC AUC** | **52,8 % recall** a 5 % FPR | **USD 1,56 M** de ahorro neto estimado en meses 6–7 |
+
+**English:** An end-to-end academic case study in account-opening fraud detection. A calibrated LightGBM model translates predicted risk into a review policy with capacity constraints, explainability, fairness and drift monitoring. Financial estimates are scenario-based, not realized bank savings.
+
+[Notebook principal](TFM_Deteccion_Fraude_Emilio_Navarro.ipynb) · [Dashboard operativo (HTML)](outputs/dashboard/centinela_ops.html) · [Power BI (PBIX)](CENTINELA_Ejecutivo.pbix) · [API](outputs/api/app.py) · [Métricas del test](outputs/reportes/metricas_modelo_final_test.csv)
 
 ## Descripción
 
@@ -166,6 +178,9 @@ La respuesta de `/predecir` incluye:
 
 ### Ejecutar la API localmente
 
+> [!NOTE]
+> Demostración académica para ejecución local, sin autenticación ni endurecimiento de producción. Comprueba que `outputs/modelos/centinela_v1.joblib` esté disponible y utiliza únicamente artefactos de una fuente confiable.
+
 ```bash
 pip install -r requirements.txt
 cd outputs/api
@@ -182,7 +197,7 @@ http://127.0.0.1:8000/docs
 
 ## Dashboards
 
-El repositorio contiene dos capas de visualización:
+El repositorio contiene dos capas de visualización. Para abrir el HTML interactivo, descárgalo y ábrelo en tu navegador; para el PBIX, utiliza Power BI Desktop.
 
 - [`TFM_Dashboard_Centinela.ipynb`](TFM_Dashboard_Centinela.ipynb): generación del dashboard y monitorización.
 - [`outputs/dashboard/centinela_ops.html`](outputs/dashboard/centinela_ops.html): dashboard operativo interactivo.
@@ -281,13 +296,15 @@ El proyecto utiliza **Bank Account Fraud Dataset Suite (BAF)**, publicado por Fe
 
 El conjunto Base contiene aproximadamente **1 millón de solicitudes** y una prevalencia de fraude cercana al **1,1 %**. El análisis utiliza una estructura temporal de ocho meses.
 
-La ficha del dataset en Kaggle indica una licencia **CC BY-NC-SA 4.0**. En este proyecto se opta por no redistribuir los archivos originales: para reproducir el análisis deben descargarse directamente desde Kaggle y ubicarse en `MyDrive/TFM_Fraude/data/`, respetando las condiciones de la licencia. Este repositorio está orientado a documentar el código, resultados y artefactos desarrollados para el TFM.
+La [ficha técnica oficial de Feedzai (pregunta 44 y declaración de autores)](https://github.com/feedzai/bank-account-fraud/blob/main/documents/datasheet.pdf) declara **CC BY-NC-ND 4.0**. Consulta también las condiciones de la [distribución oficial en Kaggle](https://www.kaggle.com/datasets/sgpjesus/bank-account-fraud-dataset-neurips-2022) antes de descargar o reutilizar los datos. La reproducción recomendada es descargarlos del proveedor y ubicarlos en `MyDrive/TFM_Fraude/data/`.
+
+La carpeta `data/` conserva punteros Git LFS históricos a los ZIP; no se ha verificado la disponibilidad de los objetos remotos. Las licencias de los datos y del código de terceros son independientes del código propio. No se ha establecido una licencia general para este repositorio.
 
 ---
 
 ## Limitaciones
 
-- El dataset es sintético y no representa directamente una cartera bancaria productiva.
+- El dataset es sintético y no representa directamente una cartera bancaria productiva. Sus autores desaconsejan usar modelos entrenados en él directamente en aplicaciones reales de fraude.
 - La evaluación económica depende de supuestos explícitos sobre severidad y coste de revisión.
 - La ventana disponible para calibración y evaluación temporal es limitada.
 - La auditoría de equidad es académica y requeriría una gobernanza adicional antes de cualquier uso real.
