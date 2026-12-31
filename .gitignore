@@ -10,7 +10,8 @@ __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
 
-# Datos (no se redistribuyen por licencia CC BY-NC-ND del dataset BAF)
+# Datos: descargar BAF desde su fuente original y consultar su licencia.
+# Evitar añadir nuevas copias de los ZIP o datos originales al repositorio.
 data/
 *.csv
 *.csv.zip
