@@ -1,31 +1,25 @@
-CENTINELA — Detección de Fraude en Apertura de Cuentas Bancarias
-TFM — Emilio Andrés Navarro Vergara — Máster Data Science, Big Data and Bussines Analytics UCM, 7.ª ed.
+CENTINELA — Detección de fraude en apertura de cuentas bancarias
+Trabajo Fin de Máster · Emilio Andrés Navarro Vergara · UCM · 2026
 
-CONTENIDO
-- Memoria_TFM_Emilio_Navarro.pdf ...... memoria (20 caras)
-- Anexo_A_Notebook_TFM.html ........... código completo, EDA y modelado con salidas
-- Anexo_B_Dashboard_y_Monitor.html .... panel de operaciones y monitor de deriva (código)
-- dashboard/centinela_ops.html ........ panel interactivo (abrir en cualquier navegador)
-- powerbi/CENTINELA_Ejecutivo.pbix .... cuadro de mando ejecutivo
-- api/ ................................ servicio de predicción (FastAPI) + solicitud de ejemplo
-- modelos/centinela_v1.joblib ......... sistema empaquetado (preprocesador+modelo+calibrador+umbral)
-- requirements.txt .................... dependencias de Python del proyecto
-- video_link.txt ...................... enlace al vídeo
+La documentación principal del repositorio está en README.md. Allí se
+encuentran los resultados, la metodología, los supuestos, la instalación,
+la reproducción del análisis y los enlaces a los entregables.
 
-REQUISITOS E INSTALACIÓN
-Entorno: Python 3.12; semilla global 42.
+Archivos principales:
+- Memoria_TFM_Emilio_Navarro.docx
+- TFM_Deteccion_Fraude_Emilio_Navarro.ipynb
+- TFM_Dashboard_Centinela.ipynb
+- outputs/dashboard/centinela_ops.html
+- CENTINELA_Ejecutivo.pbix
+- outputs/api/app.py
+- outputs/modelos/centinela_v1.joblib
+- requirements.txt
 
-1. Crear un entorno virtual (recomendado):
-   python -m venv venv
-   venv\Scripts\activate          (Windows)
-   source venv/bin/activate       (Linux/Mac)
+Proyecto académico con datos sintéticos. Las estimaciones económicas
+son simuladas y no constituyen resultados de un banco real.
 
-2. Instalar las dependencias:
-   pip install -r requirements.txt
-
-REPRODUCCIÓN
-Datos: Bank Account Fraud (BAF), Feedzai/NeurIPS 2022 — descarga desde Kaggle
-(licencia CC BY-NC-ND: los datos no se redistribuyen en este paquete).
-
-API local: una vez instaladas las dependencias, desde api/:
-   uvicorn app:app
+Datos: Bank Account Fraud Dataset Suite (Feedzai, NeurIPS 2022).
+Ficha técnica oficial:
+https://github.com/feedzai/bank-account-fraud/blob/main/documents/datasheet.pdf
+La reproducción recomendada descarga los datos del proveedor original.
+Consulta las condiciones de licencia antes de reutilizar el material.
